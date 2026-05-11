@@ -36,7 +36,7 @@ export const config: Options.Testrunner = {
     // Enable automatic session recovery
     automationProtocol: 'webdriver',
 
-    // services: ['appium'],
+    services: ['appium'],
 
     reporters: ['spec'],
 
